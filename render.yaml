@@ -1,0 +1,7 @@
+services:
+  - type: worker
+    name: asp-exam-checker
+    env: python
+    buildCommand: pip install -r requirements.txt && playwright install --with-deps
+    startCommand: python main.py
+    autoDeploy: true
